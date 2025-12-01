@@ -26,18 +26,18 @@ Agar sistem berjalan lancar, buatlah struktur folder seperti di bawah ini.
 
 1.  Buat folder induk:
     ```bash
-    mkdir -p ~/Documents/K3-AI/nanoowl
+    mkdir -p ~/Documents/K3-nanoowl-version/nanoowl
     ```
 2.  Clone repo `jetson-containers`:
     ```bash
-    cd ~/Documents/K3-AI
+    cd ~/Documents/K3-nanoowl-version
     git clone https://github.com/dusty-nv/jetson-containers
     ```
 
 **Hasil Akhir Struktur Folder Anda harus seperti ini:**
 
 ```text
-/home/jetson/Documents/K3-AI/
+/home/jetson/Documents/K3-nanoowl-version/
 ├── jetson-containers/       (Folder hasil clone git)
 ├── nanoowl/                 (Folder script python kita)
 │   ├── install.py           (Script untuk build engine)
@@ -51,17 +51,17 @@ Agar sistem berjalan lancar, buatlah struktur folder seperti di bawah ini.
 
 Clone 3 file berikut di lokasi yang sesuai.
 
-### 1\. File Installer (`~/Documents/K3-AI/nanoowl/install.py`)
+### 1\. File Installer (`~/Documents/K3-nanoowl-version/nanoowl/install.py`)
 
 Script ini bertugas membangun "Otak" AI (TensorRT Engine) secara terpisah agar RAM tidak penuh.
 
 
 
-### 2\. File Utama (`~/Documents/K3-AI/nanoowl/k3-ai.py`)
+### 2\. File Utama (`~/Documents/K3-nanoowl-version/nanoowl/k3-ai.py`)
 
 Script ini adalah aplikasi kamera deteksi pelanggaran.
 
-### 3\. File Launcher (`~/Documents/K3-AI/setup_and_run.sh`)
+### 3\. File Launcher (`~/Documents/K3-nanoowl-version/setup_and_run.sh`)
 
 Script "Satu Klik" untuk menjalankan semuanya.
 
