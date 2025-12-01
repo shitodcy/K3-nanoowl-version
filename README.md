@@ -51,17 +51,17 @@ Agar sistem berjalan lancar, buatlah struktur folder seperti di bawah ini.
 
 Clone 3 file berikut di lokasi yang sesuai.
 
-### 1\. File Installer (`~/Documents/K3-nanoowl-version/nanoowl/install.py`)
+### 1\. File Installer ([install.py](https://github.com/Magang-API/K3-nanoowl-version/blob/main/install.py))
 
 Script ini bertugas membangun "Otak" AI (TensorRT Engine) secara terpisah agar RAM tidak penuh.
 
 
 
-### 2\. File Utama (`~/Documents/K3-nanoowl-version/nanoowl/k3-ai.py`)
+### 2\. File Utama ([k3-ai.py](https://github.com/Magang-API/K3-nanoowl-version/blob/main/k3-ai.py))
 
 Script ini adalah aplikasi kamera deteksi pelanggaran.
 
-### 3\. File Launcher (`~/Documents/K3-nanoowl-version/setup_and_run.sh`)
+### 3\. File Launcher ([setup_and_run.sh](https://github.com/Magang-API/K3-nanoowl-version/blob/main/setup_and_run.sh))
 
 Script "Satu Klik" untuk menjalankan semuanya.
 
